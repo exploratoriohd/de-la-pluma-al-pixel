@@ -1,0 +1,97 @@
+:root{--fondo:#EBEFEE;--beige:#CCB499;--claro:#C8906D;--acento:#BB6C43;--acento-txt:#A2562D;--texto:#4A413C;--serif:'Lora',Georgia,serif;--sans:'Source Sans 3','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--texto);font:1.075rem/1.7 var(--sans)}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0 0 .6em}
+a{color:var(--acento-txt)}a:hover{color:var(--texto)}
+img{max-width:100%;display:block}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:9}
+header.top{background:var(--fondo);border-bottom:3px solid var(--claro);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding-top:.6rem;padding-bottom:.6rem}
+.brand img{height:3.4rem;width:auto}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.4rem;margin:0;padding:0}
+nav a{color:var(--texto);text-decoration:none;font-weight:600;padding:.3rem 0;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--acento)}
+.btn{display:inline-block;background:var(--texto);color:#fff;padding:.65rem 1.4rem;border-radius:.4rem;text-decoration:none;font-weight:600;margin:.25rem .5rem .25rem 0}
+.btn:hover{background:var(--acento);color:#fff}
+.carousel{position:relative;background:var(--texto)}
+.slides{display:flex;transition:transform .6s ease}
+.slide{min-width:100%;margin:0;aspect-ratio:16/9;max-height:34rem;position:relative}
+.slide img,.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--beige),var(--claro));margin:0}
+.ph::after{content:attr(data-label);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1rem;color:var(--texto);font:600 1rem var(--serif);z-index:0}
+.ph img{z-index:1}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(74,65,60,.85);color:#fff;padding:.6rem 1.25rem;z-index:2}
+.carousel .viewport{overflow:hidden}
+.cbtn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(74,65,60,.8);color:#fff;border:0;font-size:1.6rem;width:3rem;height:3rem;border-radius:50%;cursor:pointer;z-index:3}
+.cbtn:hover{background:var(--acento)}.prev{left:.75rem}.next{right:.75rem}
+.intro{padding:2rem 0;text-align:center}
+section.band{padding:3rem 0}.band.alt{background:var(--beige)}
+.zz-in{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.zz-in.rev figure{order:2}.zz-in figure{aspect-ratio:4/3;border-radius:.5rem}
+.zz h2,.page h1{color:var(--acento-txt)}
+.page{padding:2.5rem 1.25rem 3rem}
+.cards{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1.5rem}
+.cards a{display:block;text-decoration:none;color:var(--texto);background:var(--fondo);border-radius:.5rem;overflow:hidden;border-bottom:4px solid var(--claro);height:100%;transition:transform .2s}
+.cards a:hover{transform:translateY(-4px);border-color:var(--acento)}
+.cards .ph{aspect-ratio:1/1;border-radius:0}.cards h3{padding:.9rem 1rem .2rem;font-size:1.15rem;margin:0}.cards p{padding:0 1rem 1rem;margin:.2rem 0 0;font-size:.95rem}
+.narrow{max-width:44rem}.pend{border-left:4px solid var(--acento);padding:.2rem 1rem;background:rgba(204,180,153,.35)}
+footer{background:var(--texto);color:var(--fondo);padding:2rem 0;margin-top:2rem;font-size:.95rem}
+footer a{color:var(--claro)}footer img{height:3rem;margin-bottom:.8rem}
+@media(max-width:44rem){.zz-in{grid-template-columns:1fr}.zz-in.rev figure{order:0}.brand img{height:2.8rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== Taller de escritura: título, epígrafe y cuerpo de texto ===== */
+.titulo-taller{text-align:center;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(1.4rem,3vw,2rem)}
+.epigrafe{max-width:26rem;margin:1.5rem auto 2rem;padding:1.2rem 0;text-align:center;font:italic 500 1.1rem/1.7 var(--serif);border-top:2px solid var(--claro);border-bottom:2px solid var(--claro)}
+.epigrafe blockquote{margin:0}.epigrafe figcaption{font-size:.85rem;text-align:right;margin-top:.8rem;line-height:1.5}
+.cuerpo p,.texto p{text-align:justify;hyphens:auto}
+.cuerpo .talleristas{text-align:right;font-weight:600;color:var(--acento-txt)}
+.texto blockquote{font-size:.95rem;margin:1.2rem 0;padding-left:1rem;border-left:3px solid var(--claro)}
+.texto .poema{max-width:28rem;margin:1.5rem auto}.texto .poema p{text-align:left;hyphens:none}
+.texto .poema h2{color:var(--acento-txt);font-size:1.1rem}
+.texto hr{border:0;border-top:2px dotted var(--claro);margin:1.8rem 0}
+.texto .nota,.kicker{font-size:.9rem;color:var(--claro)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.contacto{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem;margin-top:2rem}
+.contacto section{background:rgba(255,255,255,.55);border-bottom:4px solid var(--claro);border-radius:.5rem;padding:1.5rem 1.5rem 1.2rem}
+.contacto h2{color:var(--acento-txt);font-size:1.3rem}.contacto h3{font-size:1rem;margin:1.2rem 0 .4rem}
+.correos{list-style:none;margin:0;padding:0;overflow-wrap:anywhere}.correos li{margin:.3rem 0}
+/* ===== Imágenes de cada cuento, portada y visor de PDF de cada protocolo ===== */
+.galeria-texto{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,20rem));gap:1.2rem;justify-content:center;margin:1.5rem 0 2rem}
+.galeria-texto:empty{display:none}
+.galeria-texto figure,.portada{margin:0}
+.galeria-texto img,.portada img{display:block;width:100%;height:auto;border-radius:.4rem}
+.portada{max-width:22rem;margin:1.5rem auto}.portada:empty{display:none}
+.pdf-barra{display:flex;flex-wrap:wrap;gap:.25rem .5rem;margin:1.5rem 0 .75rem}
+.pdf-viewer{max-height:80vh;overflow:auto;border:2px solid var(--claro);background:#d9d4cf;padding:.75rem;border-radius:.4rem;-webkit-overflow-scrolling:touch}
+.pdf-viewer canvas{display:block;width:100%;height:auto;margin:0 auto .75rem;background:#fff;box-shadow:0 .2rem .6rem rgba(74,65,60,.25)}
+.pdf-viewer iframe{display:block;width:100%;height:75vh;border:0;background:#fff}
+.pdf-msg{margin:.5rem;color:var(--texto)}
+
+.autor-linea{margin:-.4rem 0 1rem;color:var(--texto)}
+
+/* ===== Variante cálida (crema + terracota) con modo oscuro ===== */
+:root{color-scheme:light;--fondo:#F1E5D6;--superficie:#F9F2E8;--texto:#4A413C;--beige:#CCB499;--claro:#C8906D;--acento:#BB6C43;--acento-txt:#96502A;--header:#F9F2E8;--sombra:rgba(74,65,60,.14);--btn-bg:#4A413C;--btn-txt:#F9F2E8;--btn-hover:#BB6C43;--btn-hover-txt:#fff;--pie-bg:#4A413C;--pie-txt:#F1E5D6;--visor:#E3D2BD;--pend:rgba(204,180,153,.4)}
+html[data-tema="oscuro"]{color-scheme:dark;--fondo:#2A2421;--superficie:#352D29;--texto:#EFE6DA;--beige:#3A322D;--acento-txt:#E3A982;--header:#221D1A;--sombra:rgba(0,0,0,.45);--btn-bg:#C8906D;--btn-txt:#2A2421;--btn-hover:#E3A982;--btn-hover-txt:#2A2421;--pie-bg:#1C1816;--pie-txt:#EFE6DA;--visor:#1C1816;--pend:rgba(200,144,109,.16)}
+body{background:var(--fondo);color:var(--texto);transition:background-color .3s,color .3s}
+header.top{background:var(--header)}
+.skip:focus{background:var(--superficie);color:var(--texto)}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+.btn{background:var(--btn-bg);color:var(--btn-txt)}.btn:hover,.btn:focus-visible{background:var(--btn-hover);color:var(--btn-hover-txt)}
+.carousel{background:#4A413C}
+.band.alt{background:var(--beige)}
+.ph{background:linear-gradient(135deg,#CCB499,#C8906D)}.ph::after{color:#4A413C}
+.cards a{background:var(--superficie);color:var(--texto);box-shadow:0 .25rem .9rem var(--sombra)}
+.cards .ph{border:3px solid var(--acento);border-radius:0}
+.contacto section{background:var(--superficie)}
+.pend{background:var(--pend)}
+.texto .nota,.kicker{color:var(--acento-txt)}
+.pdf-viewer{background:var(--visor)}
+footer{background:var(--pie-bg);color:var(--pie-txt)}
+.brand .logo-oscuro{display:none}
+html[data-tema="oscuro"] .brand .logo-claro{display:none}
+html[data-tema="oscuro"] .brand .logo-oscuro{display:block}
+.tema{display:inline-flex;align-items:center;gap:.45rem;background:transparent;color:var(--texto);border:2px solid var(--claro);border-radius:2rem;padding:.3rem .9rem;font:600 .9rem var(--sans);cursor:pointer}
+.tema:hover{background:var(--claro);color:#2A2421}
+.tema .ico{font-size:1.1rem;line-height:1}
