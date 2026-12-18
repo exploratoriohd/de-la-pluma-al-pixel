@@ -9,7 +9,7 @@
 
 Galería web con los resultados de la divulgación del proyecto de investigación sobre **mujeres escritoras en revistas literarias de Colombia** (siglos XIX y XX): los textos creados en un taller de investigación-creación y los protocolos de digitalización elaborados en un taller de transferencia.
 
-**Sitio publicado:** [plumapixel.exploratoriohd.net](https://plumapixel.exploratoriohd.net/)
+**Sitio publicado:** https://CUENTA.github.io/REPOSITORIO/
 
 ## Sobre el proyecto
 
@@ -20,14 +20,14 @@ Se organizó en dos talleres:
 | Taller | Responsable | Resultado en el sitio |
 |---|---|---|
 | **Taller de escritura** · *Creamos memoria: mujeres escritoras del siglo XIX y XX en Colombia* | Semillero de Investigación en Literatura | Seis textos de escritura creativa y biográfica, con sus ilustraciones |
-| **Taller de digitalización** · Transferencia de protocolos de digitalización (*Minimal Computing*) | Exploratorio de Humanidades Digitales | Cuatro protocolos de digitalización, con su documento PDF |
+| **Taller de digitalización** · Transferencia de protocolos de digitalización (*Minimal Computing*) | Exploratorio de Humanidades Digitales | Cuatro protocolos de digitalización, con una síntesis de cada proceso |
 
 ## Qué contiene el sitio
 
 - **Inicio:** carrusel con carteles y registros fotográficos de los talleres.
 - **Sobre el proyecto:** contexto del grupo, del proyecto internacional y de los talleres.
 - **Taller de escritura:** presentación del taller y galería de textos, cada uno con su página.
-- **Taller de digitalización:** presentación del taller y listado de protocolos, con visor de PDF integrado.
+- **Taller de digitalización:** presentación del taller y listado de protocolos, con la síntesis de cada proceso.
 - **Sobre nosotros:** equipos responsables y datos de contacto.
 - Modo claro y oscuro, diseño adaptable a celulares y navegación accesible con teclado.
 
@@ -35,7 +35,6 @@ Se organizó en dos talleres:
 
 Sitio estático en HTML, CSS y JavaScript, sin proceso de compilación ni dependencias que instalar. Se publica con **GitHub Pages** directamente desde la rama `main`.
 
-- Visor de PDF: [PDF.js](https://mozilla.github.io/pdf.js/) (Apache License 2.0), incluido en `assets/js/pdfjs/`.
 - Tipografías: Lora y Source Sans 3, desde Google Fonts.
 
 ## Estructura del repositorio
@@ -47,18 +46,17 @@ taller-escritura.html
 taller-digitalizacion.html
 sobre-nosotros.html
 cuentos/                      Una página por texto
-protocolos/                   Una página por protocolo (con visor de PDF)
+protocolos/                   Una página por protocolo (síntesis del proceso)
 assets/
   css/style.css               Estilos y colores (modo claro y oscuro)
-  js/                         Carrusel, modo oscuro y visor de PDF
+  js/                         Carrusel y modo oscuro
   img/                        Logo, carrusel e ilustraciones
-  pdf/                        PDF de los protocolos
 MANTENIMIENTO.md              Guía para actualizar contenidos
 ```
 
 ## Ver el sitio en local
 
-Abre `index.html` con doble clic, o, para verlo igual que en la web, desde una terminal en la carpeta del repositorio:
+Abre `index.html` con doble clic, o desde una terminal en la carpeta del repositorio:
 
 ```bash
 python3 -m http.server 8000
@@ -68,7 +66,7 @@ y entra a http://localhost:8000
 
 ## Actualizar contenidos
 
-La guía paso a paso (imágenes, PDF, nuevos textos y protocolos, hipervínculos) está en [MANTENIMIENTO.md](MANTENIMIENTO.md).
+La guía paso a paso (imágenes, nuevos textos y protocolos, hipervínculos) está en [MANTENIMIENTO.md](MANTENIMIENTO.md).
 
 ## Créditos
 

@@ -8,19 +8,18 @@ Cómo actualizar el sitio desde el navegador, sin instalar nada. Todo se hace en
 2. **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
 3. El sitio queda en `https://CUENTA.github.io/REPOSITORIO/`. Copia esa dirección en la línea «Sitio publicado» del `README.md`.
 
-## Imágenes y PDF
+## Imágenes
 
 Súbelos a la carpeta indicada con **Add file → Upload files**, con estos nombres exactos (se distingue mayúsculas, tildes y extensión). Lo que no exista simplemente no se muestra.
 
 | Qué | Dónde | Nombre |
 |---|---|---|
-| Carrusel (16:9) | `assets/img/` | `carrusel-1.jpg` (cartel escritura), `carrusel-2.jpg` y `carrusel-3.jpg` (registros escritura), `carrusel-4.jpg` (cartel digitalización), `carrusel-5.jpg` y `carrusel-6.jpg` (registros digitalización) |
+| Carrusel (16:9) | `assets/img/` | `carrusel-1.jpg` (cartel escritura), `carrusel-2.jpg` (foto escritura), `carrusel-4.jpg` (cartel digitalización), `carrusel-5.jpg` (foto digitalización) |
 | Sobre el proyecto (4:3) | `assets/img/` | `proyecto-1.jpg` … `proyecto-4.jpg` |
 | Imágenes de cada texto (hasta 4) | `assets/img/` | `cuento-1.jpg`, `cuento-1-2.jpg`, `cuento-1-3.jpg`, `cuento-1-4.jpg`; igual para `cuento-2` … `cuento-6`. La primera es también la de la tarjeta del listado |
 | Ilustración de cada protocolo | `assets/img/` | `protocolo-1.jpg` … `protocolo-4.jpg` |
-| PDF de cada protocolo | `assets/pdf/` | `protocolo-1.pdf` … `protocolo-4.pdf` |
 
-Recomendado: imágenes JPG de menos de 300 KB (se pueden reducir gratis en squoosh.app) y PDF de menos de 25 MB. GitHub no admite archivos de más de 100 MB.
+Recomendado: imágenes JPG de menos de 300 KB (se pueden reducir gratis en squoosh.app).
 
 ## Textos y datos
 
@@ -52,6 +51,5 @@ Los colores están al final de `assets/css/style.css`, en las variables de `:roo
 |---|---|
 | Error 404 al abrir el sitio | Pages aún no termina de publicar (espera 2 minutos y revisa la pestaña **Actions**) o la dirección está mal escrita |
 | Una imagen no aparece | Nombre, mayúsculas o extensión distintos a los de la tabla |
-| El PDF no se ve | El archivo no está en `assets/pdf/` con el nombre exacto; el visor indica la ruta que busca |
 | Sin formato ni colores | La carpeta `assets/` quedó mal subida |
 | El sitio no publica | El repositorio es privado (debe ser público en cuentas gratuitas) |
