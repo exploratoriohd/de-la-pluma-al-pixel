@@ -9,7 +9,7 @@
 
 Galería web con los resultados de la divulgación del proyecto de investigación sobre **mujeres escritoras en revistas literarias de Colombia** (siglos XIX y XX): los textos creados en un taller de investigación-creación y los protocolos de digitalización elaborados en un taller de transferencia.
 
-**Sitio publicado:** https://CUENTA.github.io/REPOSITORIO/
+**Sitio publicado:** [plumapixel.exploratoriohd.net](https://plumapixel.exploratoriohd.net/)
 
 ## Sobre el proyecto
 
